@@ -28,7 +28,14 @@ List.Accumulate(
 // Step 5:   10    5     15
 
 ```
+```
 
-
+List.Generate(
+   initial as function,
+   condition as function,
+   next as function,
+   optional selector as nullable function,
+) as list
+```
 
 

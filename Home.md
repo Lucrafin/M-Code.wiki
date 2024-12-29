@@ -37,5 +37,12 @@ List.Generate(
    optional selector as nullable function,
 ) as list
 ```
-
+```
+// Output {2, 4, 6, 8, 10}
+List.Generate(
+    () => 2,
+    each _ <= 10,
+    each _ + 2
+ )
+```
 

@@ -19,4 +19,16 @@ List.Accumulate(
     0,
     (s, c) => s + c
  )
+
+//          s    c    s + c
+// Step 1   0    1      1
+// Step 2   1    2      3
+// Step 3   3    3      6
+// Step 4   6    4     10
+// Step 5  10    5     15
+
 ```
+
+
+
+

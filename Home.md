@@ -46,3 +46,12 @@ List.Generate(
  )
 ```
 
+```
+// Output {2, 4, 6, 8, 10}
+ List.Accumulate(
+    { 1..5 },
+    {},
+    (s, c) => s & { c * 2 }
+ )
+```
+

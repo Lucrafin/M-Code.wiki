@@ -66,7 +66,8 @@ List.TransformMany(
 List.TransformMany(
      { 1..5 },                   
      ( x )    => { List.Repeat( {0}, 5 ) },  
-     ( x, y ) => List.ReplaceRange( y, x-1, 1, {1} ) 
+     ( x, y ) => List.ReplaceRange( y, x-1, 1, {1} ) // x is an element from the original list, and 
+                                                     // y is an element from the intermediate list generated in the first stage
 )
 // Output
 // { 1, 0, 0, 0, 0 }

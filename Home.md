@@ -11,7 +11,6 @@ List.Accumulate(
 ) as any
 
 ```
-
 ```
 // Output 15
  List.Accumulate(
@@ -29,6 +28,15 @@ List.Accumulate(
 
 ```
 ```
+// Output {2, 4, 6, 8, 10}
+ List.Accumulate(
+    { 1..5 },
+    {},
+    (s, c) => s & { c * 2 }
+ )
+
+```
+```
 
 List.Generate(
    initial as function,
@@ -36,6 +44,7 @@ List.Generate(
    next as function,
    optional selector as nullable function,
 ) as list
+
 ```
 ```
 // Output {2, 4, 6, 8, 10}
@@ -45,13 +54,28 @@ List.Generate(
     each _ + 2
  )
 ```
+```
+List.TransformMany(
+   list as list,
+   collectionTransform as function,
+   resultTransform as function,
+) as list
 
 ```
-// Output {2, 4, 6, 8, 10}
- List.Accumulate(
-    { 1..5 },
-    {},
-    (s, c) => s & { c * 2 }
- )
 ```
+List.TransformMany(
+     { 1..5 },                   
+     ( x )    => { List.Repeat( {0}, 5 ) },  
+     ( x, y ) => List.ReplaceRange( y, x-1, 1, {1} ) 
+)
+// Output
+// { 1, 0, 0, 0, 0 }
+// { 0, 1, 0, 0, 0 }
+// { 0, 0, 1, 0, 0 }
+// { 0, 0, 0, 1, 0 }
+// { 0, 0, 0, 0, 1 }
+
+```
+
+
 

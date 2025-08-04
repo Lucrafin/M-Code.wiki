@@ -77,6 +77,10 @@ List.TransformMany(
 // { 0, 0, 0, 0, 1 }
 
 ```
+```
+// Extract individual digits from a number and represent them as a list
 
+( n ) => if n <= 9 then { n } else @f( Number.IntegerDivide( n, 10 ) ) & { Number.Mod( n, 10 ) }
 
+```
 

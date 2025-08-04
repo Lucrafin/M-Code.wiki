@@ -83,4 +83,17 @@ List.TransformMany(
 ( n ) => if n <= 9 then { n } else @f( Number.IntegerDivide( n, 10 ) ) & { Number.Mod( n, 10 ) }
 
 ```
+```
+
+// Function to calculate the factorial of a number recursively
+let
+    Factorial = (number as number) as number =>
+        if number = 0 then
+            1
+        else
+            number * @Factorial(number - 1)
+in
+    Factorial
+
+```
 

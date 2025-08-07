@@ -2,6 +2,9 @@ Welcome to the M-Code wiki!
 
 This section is about describing the most common uses of M-code.
 
+Exempel: The sum of the first n natural numbers is given by the formula: (n * (n + 1)) / 2.
+
+
 
 ```
 List.Accumulate(
